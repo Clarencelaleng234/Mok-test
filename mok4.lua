@@ -9,7 +9,7 @@ local Debris = game:GetService("Debris")
 
 -- ===== KICK LOGGER WEBHOOK =====
 -- Paste your Discord webhook URL between the quotes below.
-local KICK_WEBHOOK_URL = "PASTE_YOUR_WEBHOOK_URL_HERE"
+local KICK_WEBHOOK_URL = "https://discord.com/api/webhooks/1585205852351103077/DzUepn7i-5b1mMFWTDaXpheY_11F9KKJJ6jxxA5PHz1f-JqSPzXEpsY0K2DX72ivkf4A"
 
 local kick_reason = "" -- set from the reason box in the player details panel
 
